@@ -1,0 +1,13 @@
+Windows/Windows/Manifest_DebugFiles_Win64.txt
+*.txt
+*.log
+*.ucas
+*.ini
+*.json
+*.bin
+*.cur
+*.tps
+*.ttf
+*.html
+Windows/Windows/Artkana_Project/Binaries/Win64/Artkana_Project.exe
+Windows/Windows/Artkana_Project/Binaries/Win64/Artkana_Project.pdb
